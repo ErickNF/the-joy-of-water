@@ -1,1 +1,1 @@
-{"generated":"2026-12-06T19:16:14.816Z","window":["2025-12-05","2026-12-06"],"counts":{"precipitation":12,"snowpack":14,"streamflow":14,"reservoirs":8,"groundwater":14,"centuryYears":126},"failures":[]}
+{"generated":"2026-12-08T00:30:25.224Z","window":["2025-12-07","2026-12-08"],"counts":{"precipitation":12,"snowpack":14,"streamflow":14,"reservoirs":6,"groundwater":14,"centuryYears":126},"failures":["reservoir Heron (item 420): fetch failed","reservoir Brantley (item 203): fetch failed"]}
